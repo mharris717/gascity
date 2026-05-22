@@ -202,7 +202,7 @@ validate with `gc doctor`.
 
 > **Advanced details:** The historical step-by-step agent split notes now live
 > in the
-> [PackV2 migration design note](https://github.com/gastownhall/gascity/blob/main/engdocs/design/packv2/migration.mdx#agents).
+> [PackV2 migration design note](https://github.com/gastownhall/gascity/blob/main/engdocs/design/packv2/migration.mdx#migrate-one-agent).
 > Treat that page as design history; prefer this guide, `gc doctor`, and the
 > generated config reference when they disagree.
 
