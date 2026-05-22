@@ -7,7 +7,7 @@ description: Mental model, forbidden edits, sanctioned escape hatches, and recov
 
 This runbook is for mayors and operators. It covers the endpoint
 architecture introduced in the
-[beads-and-Dolt contract redesign](../../engdocs/design/beads-dolt-contract-redesign.md)
+[beads-and-Dolt contract redesign](/../engdocs/design/beads-dolt-contract-redesign)
 — specifically the case where rigs **inherit** their Dolt endpoint
 from a single city-managed server. If you came here because `gc sling`
 is dropping work, `supervisor.log` shows `rigStores=0`, or your port
